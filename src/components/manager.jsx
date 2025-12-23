@@ -198,9 +198,9 @@ const Manager = () => {
               </div>
             )}
             {passwordArray.length != 0 && (
-              <div className="border border-blue-500 rounded-lg overflow-auto md:overflow-auto">
+              <div className="border border-blue-500 rounded-lg overflow-auto">
                 <table className="table-auto w-full">
-                  <thead className=" bg-blue-500 rounded-full">
+                  <thead className="bg-blue-500">
                     <tr>
                       <th className="px-4 py-2">Website URL</th>
                       <th className="px-4 py-2">Username</th>
@@ -211,31 +211,31 @@ const Manager = () => {
                   <tbody className="bg-transparent">
                     {passwordArray.map((item, index) => {
                       return (
-                        <tr key={index} className="border border-blue-500">
-                          <td className="flex gap-2 justify-center align-center text-center text-white px-4 py-2">
+                        <tr key={index} className="border-b border-blue-500">
+                          <td className=" text-center text-white px-4 py-2">
+                            <div className="flex gap-2 justify-center align-center">
                             {item.site}
                             <span className="invert cursor-pointer">
                               <lord-icon
                                 src="https://cdn.lordicon.com/iykgtsbt.json"
                                 trigger="hover"
                                 style={{ width: "28px", height: "28px" }}
-                                onClick={() => copyText(item.password)}
+                                onClick={() => copyText(item.site)}
                               ></lord-icon>
                             </span>
+                          </div>
                           </td>
 
-                          <td className="text-center text-white px-4 py-2">
-                            <div className="flex gap-2 justify-center align-center">
+                          <td className="flex gap-2 justify-center items-center text-center text-white px-4 py-2">
                               {item.username}
                               <span className="invert cursor-pointer">
                                 <lord-icon
                                   src="https://cdn.lordicon.com/iykgtsbt.json"
                                   trigger="hover"
                                   style={{ width: "28px", height: "28px" }}
-                                  onClick={() => copyText(item.password)}
+                                  onClick={() => copyText(item.username)}
                                 ></lord-icon>
                               </span>
-                            </div>
                           </td>
 
                           <td className="text-center text-white px-4 py-2">
