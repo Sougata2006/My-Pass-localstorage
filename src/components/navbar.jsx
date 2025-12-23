@@ -42,7 +42,7 @@ const navbar = () => {
         <div className="flex justify-center items-center gap-2 cursor-pointer">
           <img
             className="w-10 rounded-full"
-            src="public/icons/github.jpg"
+            src="icons/github.jpg"
             alt="Github"
           />
           <p className="text-white font-bold">Github</p>

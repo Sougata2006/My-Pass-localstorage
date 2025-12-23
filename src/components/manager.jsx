@@ -256,7 +256,7 @@ const Manager = () => {
                             <div className="invert flex justify-center items-center w-full gap-2">
                               <img
                                 className="h-6 w-6 cursor-pointer"
-                                src="public/icons/resize.png"
+                                src="icons/resize.png"
                                 alt="open"
                                 onClick={() => openinnewtab(item.site)}
                               />
