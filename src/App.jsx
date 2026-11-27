@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <div className="mb-20 min-h-[80vh]">
+      <div className="mb-20 min-h-[84vh]">
         <Manager />
       </div>
       <Footer />

@@ -1,3 +1,11 @@
+# Dependencies
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.env
+**/.env
+
 # Logs
 logs
 *.log

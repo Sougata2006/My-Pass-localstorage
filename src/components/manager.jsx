@@ -5,6 +5,7 @@ import { Bounce } from "react-toastify";
 import { v4 as uuidv4 } from "uuid";
 import Snowfall from "react-snowfall";
 import "react-toastify/dist/ReactToastify.css";
+import MusicPlayer from "./MusicPlayer";
 
 const Manager = () => {
   const ref = useRef();
@@ -116,7 +117,9 @@ const Manager = () => {
         transition={Bounce}
       />
 
-      <div className="fixed inset-0 -z-10 h-full w-full items-center px-5 py-24 [background:radial-gradient(125%_125%_at_50%_10%,#000_50%,#3a4aff_100%)]"></div>
+      <MusicPlayer />
+
+      <div className="fixed inset-0 -z-10 h-screen w-full [background:radial-gradient(125%_125%_at_50%_10%,#000_50%,#3a4aff_100%)]"></div>
 
       <div className="p-2 md:p-0 md:mycontainer">
         <div className="logo text-4xl font-bold text-white text-center cursor-pointer">
